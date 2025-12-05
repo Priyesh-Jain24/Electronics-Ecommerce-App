@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@hoangsonww/Fynoraq-electronics-backend": "file:.."
+  }
+}
